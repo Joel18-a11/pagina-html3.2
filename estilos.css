@@ -1,0 +1,253 @@
+/* Reset y estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+/* Contenedor principal */
+#contenedor {
+    width: 1000px;
+    height: 800px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Header */
+header {
+    width: 1000px;
+    height: 150px;
+    overflow: hidden;
+}
+
+#logo {
+    background-color: #FFD700;
+    width: 200px;
+    height: 150px;
+    float: left;
+    border-right: 2px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#logo img {
+    max-width: 200px;
+    max-height: 180px;
+    border-radius: 5px;
+}
+
+#slogan {
+    background-color: #f3f712;
+    width: 800px;
+    height: 150px;
+    float: left;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: #000000;
+}
+
+/* Navegación */
+nav {
+    background-color: #2529e9;
+    padding: 15px 0;
+    text-align: center;
+    clear: both;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #0cdf16;
+}
+
+/* Aside */
+aside {
+    background-color: #fa9600;
+    width: 200px;
+    height: 400px;
+    float: left;
+    padding: 20px;
+    color: white;
+}
+
+aside p {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+aside ul {
+    list-style-type: none;
+    padding-left: 10px;
+}
+
+aside li {
+    margin-bottom: 8px;
+    padding: 5px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 3px;
+}
+
+/* Section */
+section {
+    background-color: white;
+    width: 800px;
+    height: 400px;
+    float: right;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+section h1 {
+    color: #000000;
+    margin-bottom: 20px;
+    font-size: 28px;
+    border-bottom: 2px solid #ff9100;
+    padding-bottom: 10px;
+}
+
+section h2 {
+    color: #1421dc;
+    margin: 15px 0 10px 0;
+    font-size: 22px;
+}
+
+section h3 {
+    color: #c02a16;
+    margin: 12px 0 8px 0;
+    font-size: 18px;
+}
+
+section p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+section article {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    border-left: 4px solid #0c10f1;
+}
+
+/* FOOTER - ESTILOS MEJORADOS CON ICONOS */
+footer {
+    background-color: #000;
+    color: white;
+    clear: both;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+/* ICONOS DE REDES SOCIALES EN FOOTER */
+.iconos-redes {
+    margin: 12px 0 15px 0;
+    text-align: center;
+}
+
+.iconos-redes a {
+    display: inline-block;
+    margin: 0 15px;
+    transition: transform 0.3s;
+}
+
+.iconos-redes a:hover {
+    transform: scale(1.1);
+}
+
+.iconos-redes img {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid #666;
+}
+
+/* Estilos específicos para cada página */
+.biografia-info {
+    background-color: #e8f4f8;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+.galeria-item {
+    background-color: #f0f8ff;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border-left: 4px solid #9441e1;
+}
+
+/* VIDEOS - ESTILOS CORREGIDOS */
+.videos-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.video-item {
+    display: inline-block;
+    width: 45%; /* Para que quepan 2 por fila */
+    margin: 10px;
+    text-align: center;
+    vertical-align: top;
+}
+
+.video-item h3 {
+    margin-bottom: 10px;
+    color: #2529e9;
+    font-size: 18px;
+}
+
+.video-item iframe {
+    width: 100%;
+    max-width: 360px;
+    height: 200px;
+    border: none;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    #contenedor {
+        width: 95%;
+        height: auto;
+    }
+    
+    header, #logo, #slogan, aside, section {
+        width: 100%;
+        float: none;
+    }
+    
+    /* ESTILOS RESPONSIVE CORREGIDOS PARA VIDEOS */
+    .video-item {
+        width: 90%;
+        display: block;
+        margin: 15px auto;
+    }
+}
